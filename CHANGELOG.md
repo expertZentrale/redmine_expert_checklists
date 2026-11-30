@@ -6,6 +6,10 @@
 
 ## [Unreleased]
 
+### Added
+
+- **Polish translation** (`config/locales/pl.yml`), using the terms of Redmine core's Polish locale.
+
 ## [0.3.1] - 2026-11-10
 
 ### Fixed

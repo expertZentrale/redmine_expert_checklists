@@ -6,6 +6,10 @@
 
 ## [Unreleased]
 
+### Hinzugefügt
+
+- **Polnische Übersetzung** (`config/locales/pl.yml`), mit den Begriffen der polnischen Redmine-Übersetzung.
+
 ## [0.3.1] - 2026-11-10
 
 ### Behoben

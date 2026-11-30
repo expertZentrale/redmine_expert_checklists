@@ -1,0 +1,9 @@
+h3. redmine_expert_checklists 0.4.0 — 2026-11-30
+
+h4. Added
+
+* *Polish.* The user interface now also ships in Polish, using the terms of Redmine core's Polish translation. Redmine shows each user the language of their account; other languages fall back to English.
+
+h4. Upgrade notes
+
+No migrations. Replace the plugin directory and restart.

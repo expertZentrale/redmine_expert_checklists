@@ -16,7 +16,7 @@ h3. Features
 
 h3. Languages
 
-User interface in English, German, Spanish, French, Italian and Portuguese (Portugal and Brazil); other languages fall back to English. Documentation in English and German.
+User interface in English, German, Spanish, French, Italian, Polish and Portuguese (Portugal and Brazil); other languages fall back to English. Documentation in English and German.
 
 h3. Requirements
 

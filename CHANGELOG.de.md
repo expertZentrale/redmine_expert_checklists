@@ -11,6 +11,8 @@
 ### Hinzugefügt
 
 - **Polnische Übersetzung** (`config/locales/pl.yml`), mit den Begriffen der polnischen Redmine-Übersetzung.
+  Beigetragen von [@DefenduShootingSociety](https://github.com/DefenduShootingSociety).
+  ([#9](https://github.com/expertZentrale/redmine_expert_checklists/pull/9))
 
 ## [0.3.1] - 2026-11-10
 

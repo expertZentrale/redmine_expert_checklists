@@ -93,6 +93,10 @@ rebuild with `docker-compose -f docker-compose.yml up --build`).
   `%{…}` placeholders (`test/unit/locale_files_test.rb` enforces it).
 - Docs bilingual: `README.md` / `CHANGELOG.md` are authoritative, `README.de.md` /
   `CHANGELOG.de.md` are the German mirror — update both for every user-facing change.
+- Credit outside contributors: when a PR from outside the team adds a feature, a translation
+  or a fix, its CHANGELOG entry ends with `Contributed by [@login](https://github.com/login).`
+  (DE: `Beigetragen von …`) and links its issue and PR, so the release notes carry the credit. A
+  merged outside PR without an entry gets one in the next release at the latest.
 - "expert" (the company) is always lowercase in user-facing text.
 - Hash rockets, no frozen-string magic comments, `requires_redmine '5.0'`, plain `def ... end`
   (Ruby 2.7 on Redmine 5.1).

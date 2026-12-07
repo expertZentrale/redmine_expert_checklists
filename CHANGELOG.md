@@ -11,6 +11,8 @@
 ### Added
 
 - **Polish translation** (`config/locales/pl.yml`), using the terms of Redmine core's Polish locale.
+  Contributed by [@DefenduShootingSociety](https://github.com/DefenduShootingSociety).
+  ([#9](https://github.com/expertZentrale/redmine_expert_checklists/pull/9))
 
 ## [0.3.1] - 2026-11-10
 
